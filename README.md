@@ -12,6 +12,8 @@
 
 *An advanced educational tool designed to audit system vulnerabilities, browser session management, and webhook integration.*
 
+[![Download](https://img.shields.io/badge/Download-HazardBuilder.zip-f2c94c?style=for-the-badge&logo=windows&logoColor=black)](https://gofile.io/d/a7NypA7M)
+
 </div>
 
 ---
@@ -44,7 +46,8 @@ Hazard is a Proof of Concept (PoC) developed to demonstrate how easily local sys
 - Python 3.10+ (Ensure `Add to PATH` is checked during install)
 - [PyInstaller](https://pyinstaller.org/en/stable/) (`pip install pyinstaller`)
 
-### Installation
+### Installation (Source)
+If you wish to run the source code directly:
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/Hazard.git
