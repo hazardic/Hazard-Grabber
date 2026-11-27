@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.imgur.com/p0AOTK2.png" width="150" alt="Hazard Logo" />
+<img src="https://i.imgur.com/C8Ox3A5.png" width="150" alt="Hazard Logo" />
 
 # HAZARD
 
@@ -32,11 +32,7 @@ Hazard is a Proof of Concept (PoC) developed to demonstrate how easily local sys
 ## 📸 Showcase
 
 <div align="center">
-  <img src="YOUR_BUILDER_IMAGE_LINK_HERE" width="600" alt="Hazard Builder GUI" />
-  <br/>
-  <i>The Hazard GUI Builder</i>
-  <br/><br/>
-  <img src="YOUR_DISCORD_EMBED_IMAGE_LINK_HERE" width="600" alt="Discord Exfil" />
+  <img src="https://i.imgur.com/Cw6uZqr.png" width="600" alt="Discord Exfil Embed" />
   <br/>
   <i>Data Exfiltration via Webhook</i>
 </div>
